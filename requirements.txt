@@ -1,0 +1,10 @@
+pandas
+nltk
+vaderSentiment
+scikit-learn
+tensorflow
+numpy
+matplotlib
+youtube-comment-downloader
+seaborn
+google-colab
