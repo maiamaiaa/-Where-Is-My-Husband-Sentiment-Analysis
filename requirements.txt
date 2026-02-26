@@ -7,4 +7,4 @@ numpy
 matplotlib
 youtube-comment-downloader
 seaborn
-google-colab
+streamlit
